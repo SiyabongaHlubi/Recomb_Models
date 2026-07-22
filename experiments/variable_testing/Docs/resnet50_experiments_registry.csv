@@ -1,0 +1,100 @@
+phase,experiment,variable_tested,subsample,learning_rate,optimizer,head_type,trainable_depth,weight_decay,dropout_rate,scheduler,epochs,val_acc,cross_subsample_mean,cross_subsample_std,notes
+Phase 0,Epoch sweep,epochs,subsampling_01,1e-04,adam,linear,0,0.0,0.0,constant,10,0.7716,,,Phase 0 baseline reconstruction
+Phase 0,Epoch sweep,epochs,subsampling_01,1e-04,adam,linear,0,0.0,0.0,constant,20,0.7764,,,Phase 0 baseline reconstruction
+Phase 0,Epoch sweep,epochs,subsampling_01,1e-04,adam,linear,0,0.0,0.0,constant,30,0.7875,0.7684,0.0128,Phase 0 baseline reconstruction
+Phase 0,Epoch sweep,epochs,subsampling_05,1e-04,adam,linear,0,0.0,0.0,constant,10,0.7780,,,Phase 0 baseline reconstruction
+Phase 0,Epoch sweep,epochs,subsampling_05,1e-04,adam,linear,0,0.0,0.0,constant,20,0.7827,,,Phase 0 baseline reconstruction
+Phase 0,Epoch sweep,epochs,subsampling_05,1e-04,adam,linear,0,0.0,0.0,constant,30,0.7955,0.7657,0.0053,Phase 0 baseline reconstruction
+Phase 0,Epoch sweep,epochs,subsampling_08,1e-04,adam,linear,0,0.0,0.0,constant,10,0.7923,,,Phase 0 baseline reconstruction
+Phase 0,Epoch sweep,epochs,subsampling_08,1e-04,adam,linear,0,0.0,0.0,constant,20,0.7987,,,Phase 0 baseline reconstruction
+Phase 0,Epoch sweep,epochs,subsampling_08,1e-04,adam,linear,0,0.0,0.0,constant,30,0.8019,0.7662,0.0054,Phase 0 baseline reconstruction
+Phase 1,LR sweep,learning_rate,subsampling_01,3e-05,adam,linear,0,0.0,0.0,constant,30,0.7604,,,Single-variable ablation
+Phase 1,LR sweep,learning_rate,subsampling_01,1e-04,adam,linear,0,0.0,0.0,constant,30,0.7812,,,Single-variable ablation
+Phase 1,LR sweep,learning_rate,subsampling_01,3e-04,adam,linear,0,0.0,0.0,constant,30,0.8211,,,Single-variable ablation
+Phase 1,LR sweep,learning_rate,subsampling_01,1e-03,adam,linear,0,0.0,0.0,constant,30,0.8626,0.8408,0.0030,Single-variable ablation - BEST
+Phase 1,LR sweep,learning_rate,subsampling_05,3e-05,adam,linear,0,0.0,0.0,constant,30,0.7780,,,Single-variable ablation
+Phase 1,LR sweep,learning_rate,subsampling_05,1e-04,adam,linear,0,0.0,0.0,constant,30,0.7987,,,Single-variable ablation
+Phase 1,LR sweep,learning_rate,subsampling_05,3e-04,adam,linear,0,0.0,0.0,constant,30,0.8403,,,Single-variable ablation
+Phase 1,LR sweep,learning_rate,subsampling_05,1e-03,adam,linear,0,0.0,0.0,constant,30,0.8690,0.8317,0.0053,Single-variable ablation - BEST
+Phase 1,LR sweep,learning_rate,subsampling_08,3e-05,adam,linear,0,0.0,0.0,constant,30,0.7859,,,Single-variable ablation
+Phase 1,LR sweep,learning_rate,subsampling_08,1e-04,adam,linear,0,0.0,0.0,constant,30,0.7987,,,Single-variable ablation
+Phase 1,LR sweep,learning_rate,subsampling_08,3e-04,adam,linear,0,0.0,0.0,constant,30,0.8466,,,Single-variable ablation
+Phase 1,LR sweep,learning_rate,subsampling_08,1e-03,adam,linear,0,0.0,0.0,constant,30,0.8738,0.8381,0.0008,Single-variable ablation - BEST
+Phase 1,Optimizer sweep,optimizer,subsampling_01,1e-03,adam,linear,0,0.0,0.0,constant,30,0.8706,0.8546,0.0035,Single-variable ablation - BEST
+Phase 1,Optimizer sweep,optimizer,subsampling_01,1e-03,adamw,linear,0,0.0,0.0,constant,30,0.8706,,,Single-variable ablation
+Phase 1,Optimizer sweep,optimizer,subsampling_01,1e-03,sgd,linear,0,0.0001,0.0,constant,30,0.7875,,,Single-variable ablation
+Phase 1,Optimizer sweep,optimizer,subsampling_05,1e-03,adam,linear,0,0.0,0.0,constant,30,0.8754,0.8403,0.0047,Single-variable ablation - BEST
+Phase 1,Optimizer sweep,optimizer,subsampling_05,1e-03,adamw,linear,0,0.0,0.0,constant,30,0.8722,,,Single-variable ablation
+Phase 1,Optimizer sweep,optimizer,subsampling_05,1e-03,sgd,linear,0,0.0001,0.0,constant,30,0.8051,,,Single-variable ablation
+Phase 1,Optimizer sweep,optimizer,subsampling_08,1e-03,adam,linear,0,0.0,0.0,constant,30,0.8722,0.8413,0.0062,Single-variable ablation - BEST
+Phase 1,Optimizer sweep,optimizer,subsampling_08,1e-03,adamw,linear,0,0.0,0.0,constant,30,0.8706,,,Single-variable ablation
+Phase 1,Optimizer sweep,optimizer,subsampling_08,1e-03,sgd,linear,0,0.0001,0.0,constant,30,0.8115,,,Single-variable ablation
+Phase 1,Head sweep,head_type,subsampling_01,1e-03,adam,linear,0,0.0,0.0,constant,30,0.8706,,,Single-variable ablation
+Phase 1,Head sweep,head_type,subsampling_01,1e-03,adam,mlp,0,0.0,0.0,constant,30,0.9137,0.8829,0.0033,Single-variable ablation - BEST
+Phase 1,Head sweep,head_type,subsampling_01,1e-03,adam,mlp_dropout,0,0.0,0.0,constant,30,0.9073,,,Single-variable ablation
+Phase 1,Head sweep,head_type,subsampling_05,1e-03,adam,linear,0,0.0,0.0,constant,30,0.8690,,,Single-variable ablation
+Phase 1,Head sweep,head_type,subsampling_05,1e-03,adam,mlp,0,0.0,0.0,constant,30,0.9042,0.8695,0.0080,Single-variable ablation - BEST
+Phase 1,Head sweep,head_type,subsampling_05,1e-03,adam,mlp_dropout,0,0.0,0.0,constant,30,0.8914,,,Single-variable ablation
+Phase 1,Head sweep,head_type,subsampling_08,1e-03,adam,linear,0,0.0,0.0,constant,30,0.8754,,,Single-variable ablation
+Phase 1,Head sweep,head_type,subsampling_08,1e-03,adam,mlp,0,0.0,0.0,constant,30,0.8978,0.8674,0.0035,Single-variable ablation - BEST
+Phase 1,Head sweep,head_type,subsampling_08,1e-03,adam,mlp_dropout,0,0.0,0.0,constant,30,0.8930,,,Single-variable ablation
+Phase 1,Depth sweep,trainable_depth,subsampling_01,1e-03,adam,mlp,0,0.0,0.0,constant,30,0.9105,,,Single-variable ablation
+Phase 1,Depth sweep,trainable_depth,subsampling_01,1e-03,adam,mlp,1,0.0,0.0,constant,30,0.9026,,,Single-variable ablation
+Phase 1,Depth sweep,trainable_depth,subsampling_01,1e-03,adam,mlp,2,0.0,0.0,constant,30,0.9297,,,Single-variable ablation
+Phase 1,Depth sweep,trainable_depth,subsampling_01,1e-03,adam,mlp,3,0.0,0.0,constant,30,0.9329,0.9089,0.0086,Single-variable ablation - BEST
+Phase 1,Depth sweep,trainable_depth,subsampling_01,1e-03,adam,mlp,4,0.0,0.0,constant,30,0.9233,,,Single-variable ablation
+Phase 1,Depth sweep,trainable_depth,subsampling_05,1e-03,adam,mlp,0,0.0,0.0,constant,30,0.8978,,,Single-variable ablation
+Phase 1,Depth sweep,trainable_depth,subsampling_05,1e-03,adam,mlp,1,0.0,0.0,constant,30,0.9058,,,Single-variable ablation
+Phase 1,Depth sweep,trainable_depth,subsampling_05,1e-03,adam,mlp,2,0.0,0.0,constant,30,0.9233,,,Single-variable ablation
+Phase 1,Depth sweep,trainable_depth,subsampling_05,1e-03,adam,mlp,3,0.0,0.0,constant,30,0.9217,0.8845,0.0060,Single-variable ablation
+Phase 1,Depth sweep,trainable_depth,subsampling_05,1e-03,adam,mlp,4,0.0,0.0,constant,30,0.9329,,,Single-variable ablation - BEST
+Phase 1,Depth sweep,trainable_depth,subsampling_08,1e-03,adam,mlp,0,0.0,0.0,constant,30,0.8978,,,Single-variable ablation
+Phase 1,Depth sweep,trainable_depth,subsampling_08,1e-03,adam,mlp,1,0.0,0.0,constant,30,0.9058,,,Single-variable ablation
+Phase 1,Depth sweep,trainable_depth,subsampling_08,1e-03,adam,mlp,2,0.0,0.0,constant,30,0.9121,,,Single-variable ablation
+Phase 1,Depth sweep,trainable_depth,subsampling_08,1e-03,adam,mlp,3,0.0,0.0,constant,30,0.9217,0.9079,0.0079,Single-variable ablation - BEST
+Phase 1,Depth sweep,trainable_depth,subsampling_08,1e-03,adam,mlp,4,0.0,0.0,constant,30,0.9201,,,Single-variable ablation
+Phase 2,Weight decay sweep,weight_decay,subsampling_01,1e-03,adam,mlp,3,0.0,0.0,constant,30,0.9281,,,Regularization tuning
+Phase 2,Weight decay sweep,weight_decay,subsampling_01,1e-03,adam,mlp,3,1e-05,0.0,constant,30,0.9249,,,Regularization tuning
+Phase 2,Weight decay sweep,weight_decay,subsampling_01,1e-03,adam,mlp,3,1e-04,0.0,constant,30,0.9249,,,Regularization tuning
+Phase 2,Weight decay sweep,weight_decay,subsampling_01,1e-03,adam,mlp,3,1e-03,0.0,constant,30,0.9169,,,Regularization tuning
+Phase 2,Weight decay sweep,weight_decay,subsampling_01,1e-03,adam,mlp,3,1e-02,0.0,constant,30,0.8834,,,Regularization tuning
+Phase 2,Weight decay sweep,weight_decay,subsampling_05,1e-03,adam,mlp,3,0.0,0.0,constant,30,0.9233,,,Regularization tuning
+Phase 2,Weight decay sweep,weight_decay,subsampling_05,1e-03,adam,mlp,3,1e-05,0.0,constant,30,0.9345,,,Regularization tuning - BEST
+Phase 2,Weight decay sweep,weight_decay,subsampling_05,1e-03,adam,mlp,3,1e-04,0.0,constant,30,0.9249,,,Regularization tuning
+Phase 2,Weight decay sweep,weight_decay,subsampling_05,1e-03,adam,mlp,3,1e-03,0.0,constant,30,0.9233,,,Regularization tuning
+Phase 2,Weight decay sweep,weight_decay,subsampling_05,1e-03,adam,mlp,3,1e-02,0.0,constant,30,0.8930,,,Regularization tuning
+Phase 2,Weight decay sweep,weight_decay,subsampling_08,1e-03,adam,mlp,3,0.0,0.0,constant,30,0.9281,,,Regularization tuning
+Phase 2,Weight decay sweep,weight_decay,subsampling_08,1e-03,adam,mlp,3,1e-05,0.0,constant,30,0.9233,,,Regularization tuning
+Phase 2,Weight decay sweep,weight_decay,subsampling_08,1e-03,adam,mlp,3,1e-04,0.0,constant,30,0.9313,,,Regularization tuning - BEST
+Phase 2,Weight decay sweep,weight_decay,subsampling_08,1e-03,adam,mlp,3,1e-03,0.0,constant,30,0.9185,,,Regularization tuning
+Phase 2,Weight decay sweep,weight_decay,subsampling_08,1e-03,adam,mlp,3,1e-02,0.0,constant,30,0.8914,,,Regularization tuning
+Phase 2,Dropout sweep,dropout_rate,subsampling_01,1e-03,adam,mlp,3,1e-05,0.0,constant,30,0.9265,,,Regularization tuning
+Phase 2,Dropout sweep,dropout_rate,subsampling_01,1e-03,adam,mlp,3,1e-05,0.1,constant,30,0.9281,,,Regularization tuning
+Phase 2,Dropout sweep,dropout_rate,subsampling_01,1e-03,adam,mlp,3,1e-05,0.2,constant,30,0.9329,,,Regularization tuning - BEST
+Phase 2,Dropout sweep,dropout_rate,subsampling_01,1e-03,adam,mlp,3,1e-05,0.3,constant,30,0.9313,,,Regularization tuning
+Phase 2,Dropout sweep,dropout_rate,subsampling_01,1e-03,adam,mlp,3,1e-05,0.4,constant,30,0.9233,,,Regularization tuning
+Phase 2,Dropout sweep,dropout_rate,subsampling_01,1e-03,adam,mlp,3,1e-05,0.5,constant,30,0.9281,,,Regularization tuning
+Phase 2,Dropout sweep,dropout_rate,subsampling_05,1e-03,adam,mlp,3,1e-05,0.0,constant,30,0.9297,,,Regularization tuning
+Phase 2,Dropout sweep,dropout_rate,subsampling_05,1e-03,adam,mlp,3,1e-05,0.1,constant,30,0.9297,,,Regularization tuning
+Phase 2,Dropout sweep,dropout_rate,subsampling_05,1e-03,adam,mlp,3,1e-05,0.2,constant,30,0.9281,,,Regularization tuning
+Phase 2,Dropout sweep,dropout_rate,subsampling_05,1e-03,adam,mlp,3,1e-05,0.3,constant,30,0.9249,,,Regularization tuning
+Phase 2,Dropout sweep,dropout_rate,subsampling_05,1e-03,adam,mlp,3,1e-05,0.4,constant,30,0.9249,,,Regularization tuning
+Phase 2,Dropout sweep,dropout_rate,subsampling_05,1e-03,adam,mlp,3,1e-05,0.5,constant,30,0.9361,,,Regularization tuning - BEST
+Phase 2,Dropout sweep,dropout_rate,subsampling_08,1e-03,adam,mlp,3,1e-05,0.0,constant,30,0.9249,,,Regularization tuning
+Phase 2,Dropout sweep,dropout_rate,subsampling_08,1e-03,adam,mlp,3,1e-05,0.1,constant,30,0.9345,,,Regularization tuning - BEST
+Phase 2,Dropout sweep,dropout_rate,subsampling_08,1e-03,adam,mlp,3,1e-05,0.2,constant,30,0.9281,,,Regularization tuning
+Phase 2,Dropout sweep,dropout_rate,subsampling_08,1e-03,adam,mlp,3,1e-05,0.3,constant,30,0.9201,,,Regularization tuning
+Phase 2,Dropout sweep,dropout_rate,subsampling_08,1e-03,adam,mlp,3,1e-05,0.4,constant,30,0.9313,,,Regularization tuning
+Phase 2,Dropout sweep,dropout_rate,subsampling_08,1e-03,adam,mlp,3,1e-05,0.5,constant,30,0.9265,,,Regularization tuning
+Phase 2,Scheduler sweep,scheduler,subsampling_01,1e-03,adam,mlp,3,1e-05,0.2,constant,30,0.9345,,,LR scheduling
+Phase 2,Scheduler sweep,scheduler,subsampling_01,1e-03,adam,mlp,3,1e-05,0.2,cosine,30,0.9409,,,LR scheduling
+Phase 2,Scheduler sweep,scheduler,subsampling_01,1e-03,adam,mlp,3,1e-05,0.2,step,30,0.9441,,,LR scheduling - BEST
+Phase 2,Scheduler sweep,scheduler,subsampling_01,1e-03,adam,mlp,3,1e-05,0.2,plateau,30,0.9409,,,LR scheduling
+Phase 2,Scheduler sweep,scheduler,subsampling_05,1e-03,adam,mlp,3,1e-05,0.2,constant,30,0.9249,,,LR scheduling
+Phase 2,Scheduler sweep,scheduler,subsampling_05,1e-03,adam,mlp,3,1e-05,0.2,cosine,30,0.9361,,,LR scheduling - BEST
+Phase 2,Scheduler sweep,scheduler,subsampling_05,1e-03,adam,mlp,3,1e-05,0.2,step,30,0.9313,,,LR scheduling
+Phase 2,Scheduler sweep,scheduler,subsampling_05,1e-03,adam,mlp,3,1e-05,0.2,plateau,30,0.9297,,,LR scheduling
+Phase 2,Scheduler sweep,scheduler,subsampling_08,1e-03,adam,mlp,3,1e-05,0.2,constant,30,0.9233,,,LR scheduling
+Phase 2,Scheduler sweep,scheduler,subsampling_08,1e-03,adam,mlp,3,1e-05,0.2,cosine,30,0.9313,,,LR scheduling
+Phase 2,Scheduler sweep,scheduler,subsampling_08,1e-03,adam,mlp,3,1e-05,0.2,step,30,0.9281,,,LR scheduling
+Phase 2,Scheduler sweep,scheduler,subsampling_08,1e-03,adam,mlp,3,1e-05,0.2,plateau,30,0.9329,,,LR scheduling - BEST
