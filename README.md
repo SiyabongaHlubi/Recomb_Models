@@ -1,6 +1,6 @@
 # SARS-CoV-2 Classification & CNN Architecture Optimization
 
-This repository contains benchmarking, cross-evaluation, and scientific optimization pipelines for Deep Convolutional Neural Networks (CNNs) applied to SARS-CoV-2 binary classification tasks. It presents empirical evaluations comparing **ResNet-18**, **VGG-16**, and **ResNet-50** architectures across multi-fold subsampling sets.
+This repository contains benchmarking, cross-evaluation, and scientific optimization pipelines for Deep Convolutional Neural Networks (CNNs) applied to SARS-CoV-2 binary classification tasks. It presents empirical evaluations comparing **VGG-16**, and **ResNet-50** architectures across multi-fold subsampling sets.
 
 ---
 
