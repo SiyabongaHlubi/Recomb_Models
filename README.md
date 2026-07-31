@@ -2,6 +2,8 @@
 
 This repository contains benchmarking, cross-evaluation, and scientific optimization pipelines for Deep Convolutional Neural Networks (CNNs) applied to SARS-CoV-2 binary classification tasks. It presents empirical evaluations comparing **VGG-16**, and **ResNet-50** architectures across multi-fold subsampling sets.
 
+I would like to thank the authors of this paper: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0309391 as they did the major majority of the heavy lifting. I simply decided to investigate if it would be possible to make the same idea work with a lighter weight model.
+
 ---
 
 ## 📌 Key Findings & Benchmark Highlights
